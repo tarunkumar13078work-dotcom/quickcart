@@ -1,0 +1,62 @@
+:root {
+  color-scheme: dark;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+  color: #f2edff;
+  background-color: #0f0b16;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --color-bg: #0f0b16;
+  --color-bg-soft: #151028;
+  --color-card: #1b1430;
+  --color-card-border: rgba(143, 107, 255, 0.22);
+  --color-text: #f2edff;
+  --color-muted: #b8b1d6;
+  --color-accent: #8f6bff;
+  --color-accent-strong: #b54cff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  color: var(--color-text);
+  background: radial-gradient(
+      1200px 600px at 10% -10%,
+      rgba(124, 68, 255, 0.35) 0%,
+      transparent 60%
+    ),
+    radial-gradient(
+      900px 600px at 110% 0%,
+      rgba(75, 33, 138, 0.45) 0%,
+      transparent 70%
+    ),
+    linear-gradient(160deg, #0f0b16 0%, #120a1f 45%, #0b0715 100%);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.main-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 32px 20px 72px;
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    padding: 28px 16px 60px;
+  }
+}
