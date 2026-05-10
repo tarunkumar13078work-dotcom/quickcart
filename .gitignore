@@ -7,10 +7,22 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
+# Dependencies and build outputs
+node_modules/
+dist/
+dist-ssr/
+coverage/
 *.local
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Vite cache/timestamp files
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+.vite/
 
 # Editor directories and files
 .vscode/*

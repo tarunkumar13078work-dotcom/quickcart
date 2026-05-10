@@ -1,6 +1,6 @@
-# QuickCart (Part 1)
+# quickcart
 
-QuickCart is a responsive single-page shopping UI built with React and Vite. This part focuses on displaying a clean product grid with modern styling.
+A lightweight shopping cart app built with React.
 
 ## Features
 - Gradient header with title and subtitle
